@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💝</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600&family=Parisienne&family=Playfair+Display:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating hearts background -->
+    <div class="hearts-bg"></div>
+
+    <!-- Main container -->
+    <div id="main-container">
+        
+        <!-- Section 1: The Question (FIRST) -->
+        <section id="question-section" class="active">
+            <div id="container">
+                <div id="image-container"></div>
+                <div id="text-container">
+                    <div id="question">Will you be my valentine?</div>
+                    <div id="options">
+                        <button id="yes-button" onclick="selectOption('yes')">Yes</button>
+                        <button id="no-button" onclick="selectOption('no')">No</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: First Envelope/Letter -->
+        <section id="letter-section-1">
+            <div class="envelope-wrapper">
+                <div class="envelope" id="envelope-1">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-front">
+                        <div class="wax-seal">💌</div>
+                    </div>
+                </div>
+                <div class="letter" id="letter-1">
+                    <div class="letter-content">
+                        <div class="letter-header">To My Destiny,</div>
+                        <div class="letter-body">
+                            <p>There is something about you that feels like destiny moving softly. Not loud. Not dramatic. Just certain. Like the sun rising without asking permission.</p>
+                            
+                            <p>When I look at you, I don't just see beauty, I see the future unfolding gently. I see the woman I want beside me when life is heavy. I see the only name my heart says when it makes long-term plans. You are not a chapter in my story. You are the reason the story has meaning.</p>
+                            
+                            <p>You feel like the dua I didn't know how to form properly. Like Allah understood my heart better than I did and sent you as the answer. And sometimes I sit quietly and think… out of billions of people on this earth, somehow my path crossed yours. That is not coincidence. That is mercy.</p>
+                            
+                            <p>I don't love you in a temporary way.<br>
+                            I love you in a "let's build something unshakeable" way.<br>
+                            In a "choose you even when it's hard" way.<br>
+                            In a "grow old and still look at you like the first time" way.</p>
+                            
+                            <p>If life tests us, I will not step back.<br>
+                            If storms come, I will stand firmer.<br>
+                            If time changes everything around us, my love will still recognize you instantly.</p>
+                            
+                            <p>You are not just the woman I love.<br>
+                            You are the peace I protect.<br>
+                            The softness I cherish.<br>
+                            The future I am willing to work for.</p>
+                            
+                            <p>And if one day someone asks me what love truly feels like…<br>
+                            I won't explain it.<br>
+                            I will just point to you...</p>
+                        </div>
+                        <div class="letter-signature">
+                            With all my heart,<br>
+                            <span class="signature-name">Your Forever</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="next-page-btn" id="next-page-btn-1" onclick="goToLetterPage2()">Next page...</button>
+            </div>
+        </section>
+
+        <!-- Section 3: Second Envelope/Letter (Book Style) -->
+        <section id="letter-section-2">
+            <div class="envelope-wrapper">
+                <div class="envelope book-envelope" id="envelope-2">
+                    <div class="book-cover book-left">
+                        <div class="book-spine"></div>
+                        <div class="heart-lock">💝</div>
+                    </div>
+                    <div class="book-cover book-right">
+                        <div class="book-decoration">
+                            <div class="heart-pattern">💕</div>
+                            <div class="heart-pattern">💗</div>
+                            <div class="heart-pattern">💓</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="letter book-letter" id="letter-2">
+                    <div class="letter-content">
+                        <div class="letter-header">My Favorite Interruption,</div>
+                        <div class="letter-body">
+                            <p>You are my favorite interruption.</p>
+                            
+                            <p>In the middle of busy days, loud thoughts, serious plans, you appear in my mind and suddenly none of it feels as heavy. Not because you fix everything. But because you remind me why I'm doing any of it.</p>
+                            
+                            <p>You don't feel like fate.<br>
+                            You feel like precision.</p>
+                            
+                            <p>Like someone studied my heart quietly and designed you with details only I would notice — the way you react when you're excited, the way your silence sometimes says more than your words, the way your presence changes the temperature of a room without trying.</p>
+                            
+                            <p>I don't love you in poetry.<br>
+                            I love you in small proofs.</p>
+                            
+                            <p>In remembering the things you mention once.<br>
+                            In caring about your moods before you explain them.<br>
+                            In wanting your opinion before making decisions.<br>
+                            In feeling slightly incomplete when I haven't heard from you.</p>
+                            
+                            <p>You are not an idea to me.<br>
+                            You are specific.</p>
+                            
+                            <p>And that's what makes this powerful.</p>
+                            
+                            <p>Because I don't love "a woman."<br>
+                            I love you — your timing, your tone, your softness, your stubbornness, your mind, your calm, your spark.</p>
+                            
+                            <p>And if I had to explain what you mean to me in the simplest way possible, I'd say this:<br>
+                            You are the one person I don't have to perform around.<br>
+                            And that kind of comfort is rare.</p>
+                        </div>
+                        <div class="letter-signature">
+                            Forever grateful for you,<br>
+                            <span class="signature-name">Yours Always</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="next-page-btn" id="next-page-btn-2" onclick="goToFinalPage()">For You →</button>
+            </div>
+        </section>
+
+        <!-- Section 4: Final Love Page -->
+        <section id="final-page">
+            <div class="love-page-container">
+                <div class="floating-hearts-animation"></div>
+                <div class="love-content">
+                    <div class="main-heart">
+                        <svg viewBox="0 0 100 100" class="heart-svg">
+                            <path d="M50,90 C20,70 5,50 5,35 C5,20 15,10 27.5,10 C35,10 42,14 50,22 C58,14 65,10 72.5,10 C85,10 95,20 95,35 C95,50 80,70 50,90 Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h1 class="love-title">You & Me</h1>
+                    <div class="love-subtitle">Forever & Always</div>
+                    <div class="heart-grid">
+                        <div class="heart-item">💕</div>
+                        <div class="heart-item">💖</div>
+                        <div class="heart-item">💗</div>
+                        <div class="heart-item">💓</div>
+                        <div class="heart-item">💝</div>
+                        <div class="heart-item">❤️</div>
+                    </div>
+                    <div class="love-message">
+                        <p>Every beat of my heart whispers your name</p>
+                        <p>Every dream I have has you in it</p>
+                        <p>Every future I imagine includes you</p>
+                    </div>
+                    <div class="infinity-symbol">∞</div>
+                    <div class="final-text">This is forever.</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Audio elements -->
+    <audio id="yay-sound" preload="auto">
+        <source src="yay-sound.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="background-music" preload="auto" loop>
+        <source src="background-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
